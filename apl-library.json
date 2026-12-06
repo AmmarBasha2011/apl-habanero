@@ -1,0 +1,20 @@
+{
+  "name": "habanero",
+  "package": "habanero",
+  "version": "1.0.0",
+  "title": "مكتبة habanero — مكتبة habanero للغة APL للغة APL",
+  "description": "مكتبة habanero للغة APL. كلمات عربية للغة APL تلف حزمة habanero.",
+  "entry": "habanero_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "habanero"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "habanero"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-habanero"
+}
