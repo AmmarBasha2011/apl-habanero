@@ -3,7 +3,7 @@
  "package": "habanero",
  "version": "1.0.0",
  "title": "مكتبة habanero للغة APL",
- "description": "مكتبة habanero للغة APL. كلمات عربية للغة APL تلف حزمة habanero.",
+ "description": "البحث في Crossref العلمية بأسماء عربية: النتائج وإجماليها وترتيبها.",
  "entry": "habanero_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
